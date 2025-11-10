@@ -1,0 +1,168 @@
+Uri: https://cdn.utmify.com.br/scripts/utms/latest.js
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\scripts\utms\latest.js
+Content Type: text/javascript
+
+Uri: https://deolhotik0k.shop/
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\index.htm
+Content Type: text/html
+
+Uri: https://deolhotik0k.shop/css/styles.css
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\css\styles.css
+Content Type: text/css
+
+Uri: https://deolhotik0k.shop/fonts/TikTokDisplayFont-Bold.otf
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\fonts\TikTokDisplayFont-Bold.otf
+Content Type: application/x-font-woff
+
+Uri: https://deolhotik0k.shop/fonts/TikTokDisplayFont-Bold.woff
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\fonts\TikTokDisplayFont-Bold.woff
+Content Type: application/font-woff
+
+Uri: https://deolhotik0k.shop/fonts/TikTokDisplayFont-Bold.woff2
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\fonts\TikTokDisplayFont-Bold.woff2
+Content Type: font/woff2
+
+Uri: https://deolhotik0k.shop/fonts/TikTokDisplayFont-Regular.otf
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\fonts\TikTokDisplayFont-Regular.otf
+Content Type: application/x-font-woff
+
+Uri: https://deolhotik0k.shop/fonts/TikTokDisplayFont-Regular.woff
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\fonts\TikTokDisplayFont-Regular.woff
+Content Type: application/font-woff
+
+Uri: https://deolhotik0k.shop/fonts/TikTokDisplayFont-Regular.woff2
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\fonts\TikTokDisplayFont-Regular.woff2
+Content Type: font/woff2
+
+Uri: https://deolhotik0k.shop/fonts/TikTokDisplayFont-Semibold.otf
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\fonts\TikTokDisplayFont-Semibold.otf
+Content Type: application/x-font-woff
+
+Uri: https://deolhotik0k.shop/fonts/TikTokDisplayFont-Semibold.woff
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\fonts\TikTokDisplayFont-Semibold.woff
+Content Type: application/font-woff
+
+Uri: https://deolhotik0k.shop/fonts/TikTokDisplayFont-Semibold.woff2
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\fonts\TikTokDisplayFont-Semibold.woff2
+Content Type: font/woff2
+
+Uri: https://deolhotik0k.shop/fonts/TikTokFont-Bold.otf
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\fonts\TikTokFont-Bold.otf
+Content Type: application/x-font-woff
+
+Uri: https://deolhotik0k.shop/fonts/TikTokFont-Bold.woff
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\fonts\TikTokFont-Bold.woff
+Content Type: application/font-woff
+
+Uri: https://deolhotik0k.shop/fonts/TikTokFont-Bold.woff2
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\fonts\TikTokFont-Bold.woff2
+Content Type: font/woff2
+
+Uri: https://deolhotik0k.shop/fonts/TikTokFont-Regular.otf
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\fonts\TikTokFont-Regular.otf
+Content Type: application/x-font-woff
+
+Uri: https://deolhotik0k.shop/fonts/TikTokFont-Regular.woff
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\fonts\TikTokFont-Regular.woff
+Content Type: application/font-woff
+
+Uri: https://deolhotik0k.shop/fonts/TikTokFont-Regular.woff2
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\fonts\TikTokFont-Regular.woff2
+Content Type: font/woff2
+
+Uri: https://deolhotik0k.shop/fonts/TikTokFont-Semibold.otf
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\fonts\TikTokFont-Semibold.otf
+Content Type: application/x-font-woff
+
+Uri: https://deolhotik0k.shop/fonts/TikTokFont-Semibold.woff
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\fonts\TikTokFont-Semibold.woff
+Content Type: application/font-woff
+
+Uri: https://deolhotik0k.shop/fonts/TikTokFont-Semibold.woff2
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\fonts\TikTokFont-Semibold.woff2
+Content Type: font/woff2
+
+Uri: https://deolhotik0k.shop/images/01.png
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\images\01.png
+Content Type: image/png
+
+Uri: https://deolhotik0k.shop/images/foto1.jpg
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\images\foto1.jpg
+Content Type: image/jpeg
+
+Uri: https://deolhotik0k.shop/images/foto2.jpg
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\images\foto2.jpg
+Content Type: image/jpeg
+
+Uri: https://deolhotik0k.shop/images/foto3.jpg
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\images\foto3.jpg
+Content Type: image/jpeg
+
+Uri: https://deolhotik0k.shop/images/foto4.jpg
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\images\foto4.jpg
+Content Type: image/jpeg
+
+Uri: https://deolhotik0k.shop/images/foto5.jpg
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\images\foto5.jpg
+Content Type: image/jpeg
+
+Uri: https://deolhotik0k.shop/images/foto6.jpg
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\images\foto6.jpg
+Content Type: image/jpeg
+
+Uri: https://deolhotik0k.shop/images/foto7.jpg
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\images\foto7.jpg
+Content Type: image/jpeg
+
+Uri: https://deolhotik0k.shop/images/logo google play e app store.png
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\images\logo google play e app store.png
+Content Type: image/png
+
+Uri: https://deolhotik0k.shop/images/logo tiktok shop.png
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\images\logo tiktok shop.png
+Content Type: image/png
+
+Uri: https://deolhotik0k.shop/images/quantidade.png
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\images\quantidade.png
+Content Type: image/png
+
+Uri: https://deolhotik0k.shop/images/seller-avatarr.png
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\images\seller-avatarr.png
+Content Type: image/png
+
+Uri: https://deolhotik0k.shop/index.html
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\index.html
+Content Type: text/html
+
+Uri: https://deolhotik0k.shop/js/script.js
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\js\script.js
+Content Type: application/x-javascript
+
+Uri: https://deolhotik0k.shop/review01.jfif
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\review01.jfif
+Content Type: text/plain
+
+Uri: https://deolhotik0k.shop/review02.jfif
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\review02.jfif
+Content Type: text/plain
+
+Uri: https://deolhotik0k.shop/review03.jfif
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\review03.jfif
+Content Type: text/plain
+
+Uri: https://deolhotik0k.shop/review04.jfif
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\review04.jfif
+Content Type: text/plain
+
+Uri: https://deolhotik0k.shop/review05.jfif
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\review05.jfif
+Content Type: text/plain
+
+Uri: https://deolhotik0k.shop/review06.jfif
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\review06.jfif
+Content Type: text/plain
+
+Uri: https://deolhotik0k.shop/review07.jfif
+File Name: C:\Downloaded Web Sites\deolhotik0k.shop\review07.jfif
+Content Type: text/plain
+
